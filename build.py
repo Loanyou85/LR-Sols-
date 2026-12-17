@@ -42,6 +42,11 @@ def todo(label=''):
 def val(key, label=''):
     v = CLIENT.get(key, '')
     return esc(v) if v else todo(label)
+def addr():
+    """Adresse sur deux lignes ; une seule étiquette tant que rien n'est renseigné."""
+    a, c = CLIENT.get('adresse', ''), CLIENT.get('cp_ville', '')
+    if not a and not c: return todo('adresse complète')
+    return f"{val('adresse', 'adresse')}<br>{val('cp_ville', 'code postal et ville')}"
 def raw(key): return CLIENT.get(key, '') or TODO
 
 # ---------------------------------------------------------------------------
@@ -235,7 +240,7 @@ def footer(depth):
     <div>
       <h2>Coordonnées</h2>
       <address>
-        <span class="ftr-line">{ic('pin')}<span>{val('adresse', 'adresse')}<br>{val('cp_ville', 'code postal et ville')}</span></span>
+        <span class="ftr-line">{ic('pin')}<span>{addr()}</span></span>
         <span class="ftr-line">{ic('tel')}<a href="{tel_href()}">{tel_text()}</a></span>
         <span class="ftr-line">{ic('mail')}{('<a href="mailto:' + esc(CLIENT['email']) + '">' + esc(CLIENT['email']) + '</a>') if CLIENT['email'] else todo('e-mail')}</span>
       </address>
@@ -584,7 +589,7 @@ def build_contact():
         <dl>
           <div><dt>{ic('tel')}Téléphone</dt><dd><a href="{tel_href()}">{tel_text()}</a></dd></div>
           <div><dt>{ic('mail')}E-mail</dt><dd>{mail}</dd></div>
-          <div><dt>{ic('pin')}Adresse</dt><dd>{val('adresse', 'adresse')}<br>{val('cp_ville', 'code postal et ville')}</dd></div>
+          <div><dt>{ic('pin')}Adresse</dt><dd>{addr()}</dd></div>
           <div><dt>{ic('map')}Zone d'intervention</dt><dd>Vendée (85) et alentours : {', '.join(VILLES)}…</dd></div>
           <div><dt>{ic('clock')}Horaires</dt><dd>{val('horaires', 'horaires')}</dd></div>
         </dl>

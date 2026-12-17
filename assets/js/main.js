@@ -85,6 +85,11 @@
     if (mq.addEventListener) mq.addEventListener('change', paint);
   }
 
+  /* Animations du hero en pause quand il n'est plus à l'écran (économie batterie / GPU) */
+  if (hero && 'IntersectionObserver' in window) {
+    new IntersectionObserver(function (en) { hero.classList.toggle('is-off', !en[0].isIntersecting); }).observe(hero);
+  }
+
   /* ---------- Hero : sol de parquet 3D en CSS (si la photo est absente) ---------- */
   function plankTexture() {
     var c = document.createElement('canvas');
