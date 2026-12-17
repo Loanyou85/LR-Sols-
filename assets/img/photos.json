@@ -1,0 +1,135 @@
+{
+ "parquet": [
+  "Parquet en chêne posé en point de Hongrie dans un séjour lumineux",
+  "Parquet chevron en chêne clair sous un buffet vintage",
+  "Parquet contrecollé en chêne clair, lames longues, dans un salon épuré",
+  "Parquet massif aux teintes chaudes dans une pièce de vie traversante",
+  "Parquet en chêne naturel dans une salle à manger avec bow-window",
+  "Parquet à lames larges dans un grand loft aménagé",
+  "Parquet foncé posé à l'anglaise dans un salon avec cheminée",
+  "Parquet en chêne clair au pied d'un meuble TV suspendu",
+  "Parquet en chêne dans un séjour contemporain ouvert sur la cuisine"
+ ],
+ "lino": [
+  "Lino imitation bois foncé dans une cuisine blanche",
+  "Revêtement de sol vinyle dans une cuisine aux façades blanches",
+  "Sol en lino clair dans une petite cuisine fonctionnelle",
+  "Cuisine avec sol souple facile d'entretien",
+  "Sol vinyle clair dans une cuisine lumineuse",
+  "Lino aspect pierre dans une cuisine en L",
+  "Sol vinyle beige dans une cuisine familiale",
+  "Sol à motif mosaïque dans une salle de bain rétro",
+  "Lino clair dans une cuisine blanche avec plan de travail bois"
+ ],
+ "sols-souples": [
+  "Sol souple gris dans un couloir de bureaux vitrés",
+  "Revêtement de sol souple dans un grand plateau de bureaux",
+  "Sol souple résistant dans un espace de travail partagé",
+  "Sol souple aspect bois dans un espace de coworking",
+  "Sol souple aspect bois dans un espace de détente professionnel",
+  "Sol souple clair dans un hall d'accueil lumineux",
+  "Sol aspect terrazzo dans un hall de réception",
+  "Sol souple gris clair dans un bureau contemporain",
+  "Sol souple blanc dans un espace de travail vitré"
+ ],
+ "lvt": [
+  "Sol LVT imitation chêne grisé dans une pièce vide avant emménagement",
+  "Lames LVT aspect bois clair dans une cuisine moderne",
+  "LVT aspect parquet dans un séjour aux murs blancs",
+  "Sol LVT gris clair dans une pièce à vivre ouverte",
+  "LVT gris aspect bois dans un salon cathédrale",
+  "LVT gris dans une chambre lumineuse",
+  "Sol LVT clair dans une cuisine ouverte sur le jardin",
+  "LVT gris dans une cuisine avec îlot central",
+  "Lames LVT aspect chêne clair dans une grande cuisine ouverte"
+ ],
+ "toile-de-verre": [
+  "Mur texturé à peindre derrière une baignoire îlot",
+  "Gros plan d'un mur blanc à la texture fine, type toile de verre",
+  "Mur à l'aspect structuré derrière une tête de lit",
+  "Mur blanc parfaitement lisse et peint",
+  "Mur blanc uniforme dans un coin bureau",
+  "Mur blanc mat sans défaut",
+  "Mur peint gris bleuté, finition lisse",
+  "Murs blancs rénovés dans un salon",
+  "Mur blanc lumineux dans un séjour"
+ ],
+ "peinture": [
+  "Rouleau appliquant une peinture bleue sur un mur blanc",
+  "Travaux de peinture d'un mur intérieur en cours",
+  "Mur de chambre peint en bleu-gris",
+  "Mur de salon peint en vert sapin",
+  "Bureau aux murs peints en vert profond",
+  "Salon aux murs peints en bleu nuit",
+  "Mur à moulures peint en vert de gris dans une chambre",
+  "Mur peint en vert sauge dans un salon",
+  "Salon aux murs peints dans un vert très foncé"
+ ],
+ "papier-peint": [
+  "Papier peint à motif géométrique bleu dans une salle à manger",
+  "Papier peint graphique en tête de lit dans une chambre",
+  "Papier peint panoramique illustré dans une salle à manger",
+  "Papier peint effet béton derrière un canapé",
+  "Papier peint effet brique dans un séjour",
+  "Papier peint effet brique blanche",
+  "Détail des raccords d'un papier peint à motif bleu",
+  "Détail d'un papier peint à motifs géométriques",
+  "Détail d'un papier peint panoramique"
+ ],
+ "escaliers": [
+  "Escalier en bois à marches suspendues dans un séjour",
+  "Escalier aux marches en bois clair et garde-corps métallique",
+  "Escalier à marches en bois avec garde-corps vitré",
+  "Escalier moderne aux marches noires dans une maison contemporaine",
+  "Escalier en bois naturel dans une maison à charpente apparente",
+  "Escalier en bois visible à travers une baie vitrée de nuit",
+  "Détail de marches en bois massif",
+  "Détail des marches en bois d'un escalier quart tournant",
+  "Escalier droit en bois derrière une façade vitrée"
+ ],
+ "concept-douche": [
+  "Douche à l'italienne avec parois vitrées et murs blancs",
+  "Douche avec panneaux muraux gris et paroi vitrée",
+  "Douche aux murs effet marbre blanc",
+  "Salle d'eau moderne avec douche et murs gris anthracite",
+  "Salle de bain aux grands panneaux muraux effet pierre grise",
+  "Panneaux muraux effet marbre dans une salle de bain",
+  "Murs habillés de panneaux effet marbre veiné",
+  "Salle de bain aux murs gris et tasseaux bois",
+  "Salle d'eau aux murs gris sauge et meuble bois"
+ ],
+ "ragreage": [
+  "Sol béton lissé dans un grand espace vitré",
+  "Sol ragréé gris dans un long couloir professionnel",
+  "Découpe sur chantier avant la préparation du sol",
+  "Pièce protégée pendant des travaux de rénovation",
+  "Chantier de rénovation intérieure en cours",
+  "Artisan au travail sur un chantier",
+  "Outillage d'artisan pour la préparation des supports",
+  "Chantier de gros œuvre avant les travaux de finition",
+  "Perceuse en main pendant la préparation d'un chantier"
+ ],
+ "moquette": [
+  "Moquette beige dans une chambre parentale",
+  "Moquette claire et douce dans une chambre",
+  "Moquette dans un salon ouvert sur la salle à manger",
+  "Moquette anthracite dans une chambre d'hôtel",
+  "Moquette grise dans une chambre contemporaine",
+  "Moquette à motifs dans une chambre en mezzanine",
+  "Moquette sombre dans une chambre d'hôtel",
+  "Moquette grise dans une chambre spacieuse",
+  "Chambre avec tapis sur parquet"
+ ],
+ "lames-pvc": [
+  "Lames PVC aspect chêne clair dans un séjour ouvert",
+  "Lames PVC imitation bois dans un salon familial",
+  "Lames PVC aspect bois foncé dans un salon",
+  "Lames PVC imitation parquet dans un séjour lumineux",
+  "Lames PVC aspect bois foncé dans un grand salon",
+  "Lames PVC clipsables aspect bois clair",
+  "Lames PVC foncées dans un salon contemporain",
+  "Lames PVC claires dans un séjour lumineux",
+  "Lames PVC aspect bois dans un salon cosy"
+ ],
+ "hero_mode": "3d"
+}
